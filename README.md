@@ -82,5 +82,5 @@ This public repository documents the **instrumentation architecture, mechanical 
 
 ## Author
 
-**Abbhiraj Singh** — M.Eng. Candidate in Nanomechatronics Engineering, Kyoto University of Advanced Science  
+**Abbhiraj Singh** — Master's Student in Nanomechatronics Engineering, Kyoto University of Advanced Science  
 [LinkedIn](https://www.linkedin.com/in/abbhiraj-singh04) | [Email](mailto:abbhiraj04@gmail.com)
